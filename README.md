@@ -25,6 +25,7 @@ Updated / 更新: 2026-11-04
 | Set up Claude Code, Codex, or Aider | [Coding agent setup guides](docs/en/README.md#cli-and-coding-agents) | [编程 Agent 配置指南](docs/zh-CN/README.md#cli-and-coding-agents) |
 | Review usage and export billing records | [Billing and usage](docs/en/billing.md) | [计费与用量](docs/zh-CN/billing.md) |
 | Read an Agent user's ID, profile, or balance | [Agent API reference](docs/en/agent-api/README.md) | [Agent API 参考](docs/zh-CN/agent-api/README.md) |
+| Read/write blog articles or upload images | [Blog API](docs/en/blog-api/README.md) | [博客 API](docs/zh-CN/blog-api/README.md) |
 | Troubleshoot an issue | [Troubleshooting](docs/en/faq.md) | [故障排查](docs/zh-CN/faq.md) |
 
 ## Recommended paths / 推荐路径

@@ -87,6 +87,7 @@
 <a id="api-reference"></a>
 ## API 参考
 
+- [博客 API](blog-api/README.md)——文章、发布和图片素材
 - [按能力分类的 Agent API](agent-api/README.md)——[用户身份](agent-api/users.md) · [钱包](agent-api/wallet.md)
 - [聊天补全 API 指南](chat-completions.md)
 - [客户端与协议兼容说明](compatibility.md)

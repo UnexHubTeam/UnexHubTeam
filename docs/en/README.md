@@ -87,6 +87,7 @@ For runtime integration, use the [Agent API reference](agent-api/README.md): [us
 <a id="api-reference"></a>
 ## API reference
 
+- [Blog API](blog-api/README.md) — articles, publishing, and images
 - [Agent APIs by capability](agent-api/README.md) — [User identity](agent-api/users.md) · [Wallet](agent-api/wallet.md)
 - [Chat Completions API guide](chat-completions.md)
 - [Client and protocol compatibility](compatibility.md)
