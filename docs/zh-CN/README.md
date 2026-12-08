@@ -77,6 +77,7 @@
 | --- | --- | --- |
 | 模式 A · Unexhub 容器 | **单容器流程。** 管理员配置规格与价格，用户按时长付费；分容器暂不可用；空闲关闭默认 15 分钟，可设置为 0 关闭。 | 21. [Unexhub 容器开发指南](agent-development-mode-a.md) |
 | 模式 B · Cloudflare Container | **支持外部镜像仓库流程及可选 PostgreSQL/MySQL 数据库。** 长期模型凭据注入仍是第三方镜像安全上线的阻碍；D1/R2 文件工作区仍在规划中。 | 22. [开发与上传指南](agent-development-upload.md) |
+| 模式 C · 前端代理 | **平台托管前端 ZIP，业务后端由开发者自行部署。** 创建模式 C Agent 和上传前端包需要管理员权限。 | 23. [前端代理部署指南](agent-development-mode-c.md) |
 
 模式 A 指南说明外部镜像提交、拓扑限制，管理员配置的实例类型和按时长计费。模式 B 指南说明单镜像交付、版本发布时锁定的六档实例规格、Cloudflare 镜像搬运和运行时部署、以及现有模型凭据限制。两种容器模式均支持可选的每用户 SQL 数据库。两份指南均区分当前可操作的配置路径与计划中的上传、模型代理和文件工作区能力；两种模式的容器文件当前都按临时数据处理。
 
@@ -98,4 +99,4 @@
 
 ## A–Z 索引
 
-[Agent API 参考](agent-api/README.md) · [Aider](aider.md) · [CC MAX](cc-max.md) · [CC Switch](cc-switch.md) · [Chatbox](chatbox.md) · [Cherry Studio](cherry-studio.md) · [Claude Code](claude-code.md) · [Claude Code 安装](claude-code-install.md) · [Codex](codex.md) · [Codex 安装](codex-install.md) · [Cursor](cursor.md) · [VS Code](vscode-claude-code.md) · [Windsurf](windsurf.md) · [常见问题](faq.md) · [第三方路由](third-party-routing.md) · [计费](billing.md) · [聊天补全](chat-completions.md) · [快速开始](getting-started.md) · [模式 A Agent 开发](agent-development-mode-a.md) · [模式 B Agent 开发](agent-development-upload.md) · [控制台操作](quickstart.md) · [协议兼容](compatibility.md) · [openclaw-cn](openclaw-cn.md)
+[Agent API 参考](agent-api/README.md) · [Aider](aider.md) · [CC MAX](cc-max.md) · [CC Switch](cc-switch.md) · [Chatbox](chatbox.md) · [Cherry Studio](cherry-studio.md) · [Claude Code](claude-code.md) · [Claude Code 安装](claude-code-install.md) · [Codex](codex.md) · [Codex 安装](codex-install.md) · [Cursor](cursor.md) · [VS Code](vscode-claude-code.md) · [Windsurf](windsurf.md) · [常见问题](faq.md) · [第三方路由](third-party-routing.md) · [计费](billing.md) · [聊天补全](chat-completions.md) · [快速开始](getting-started.md) · [模式 A Agent 开发](agent-development-mode-a.md) · [模式 B Agent 开发](agent-development-upload.md) · [模式 C Agent 开发](agent-development-mode-c.md) · [控制台操作](quickstart.md) · [协议兼容](compatibility.md) · [openclaw-cn](openclaw-cn.md)
